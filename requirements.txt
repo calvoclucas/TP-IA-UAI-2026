@@ -1,7 +1,8 @@
 streamlit
 pandas
-tensorflow
-pillow
-numpy
-matplotlib
+openai
+langchain
+langchain-openai
+langchain-huggingface
+python-dotenv
 tabulate
