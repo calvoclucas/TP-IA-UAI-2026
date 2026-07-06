@@ -1,10 +1,10 @@
-🚀 Proyecto Final: Football Scout IA
+TP Final: Football Scout IA
 Alumno: Lucas Miguel Calvo Coltro | Materia: Python para Inteligencia Artificial (UAI 2026)
 
-📖 Descripción
+Descripción
 Sistema web integral diseñado para la automatización de scouting futbolístico mediante el uso de Inteligencia Artificial. La aplicación fusiona el Análisis Exploratorio de Datos (EDA) con Modelos de Lenguaje de Gran Escala (LLM), permitiendo a los usuarios cargar datasets de planteles y realizar consultas en lenguaje natural para la toma de decisiones estratégicas.
 
-🛠️ Stack Tecnológico
+Stack Tecnológico
 Backend: Python 3.12
 
 Framework Web: Streamlit
@@ -13,7 +13,7 @@ Inteligencia Artificial: LangChain + LLM (Meta Llama 3.1 / Kimi-K2 vía Hugging 
 
 Análisis de Datos: Pandas / NumPy
 
-⚙️ Integración Técnica
+Integración Técnica
 El sistema cumple con los criterios de evaluación integrando los siguientes pilares:
 
 1. Análisis de Datos (data_utils.py)
